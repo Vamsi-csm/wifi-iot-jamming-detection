@@ -1,0 +1,9 @@
+{
+  "lags": 5,
+  "horizon": 1,
+  "roc_auc": 0.9962,
+  "precision": 0.9343,
+  "recall": 0.9851,
+  "f1": 0.959,
+  "baseline_f1_persistence": 0.9291
+}
